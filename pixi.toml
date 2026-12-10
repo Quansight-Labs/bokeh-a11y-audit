@@ -1,0 +1,54 @@
+[workspace]
+name = "bokeh-a11y-audit"
+description = "Accessibility audit of Bokeh: documentation website and audit dashboard"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "osx-64", "linux-64", "win-64"]
+
+[dependencies]
+python = "3.13.*"
+
+# -- Documentation website ------------------------------------------------------
+
+[feature.docs.dependencies]
+sphinx = "*"
+pydata-sphinx-theme = "*"
+myst-parser = "*"
+sphinx-autobuild = "*"
+sphinxcontrib-video = "*"
+sphinxext-opengraph = "*"
+
+[feature.docs.tasks]
+docs-build = { cmd = "sphinx-build -b html source {{ outdir }}", args = [{ arg = "outdir", default = "build/html" }], description = "Build the documentation website" }
+docs-serve = { cmd = "sphinx-autobuild source build/html", description = "Serve the documentation website with live reload" }
+docs-clean = { cmd = "rm -rf build", description = "Remove the documentation build directory" }
+
+# -- Linting -----------------------------------------------------------------------
+
+[feature.lint.dependencies]
+pre-commit = "*"
+
+[feature.lint.tasks]
+lint = { cmd = "pre-commit run --all-files", description = "Run all pre-commit hooks on the repository" }
+lint-install = { cmd = "pre-commit install", description = "Install the pre-commit git hooks" }
+
+# -- Dashboard ---------------------------------------------------------------------
+
+[feature.dashboard]
+channels = ["conda-forge", "bokeh/label/dev"]
+
+[feature.dashboard.dependencies]
+bokeh = { version = "==4.0.0.dev11", channel = "bokeh/label/dev" }
+pandas = "2.2.*"
+jupyterlab = "*"
+bokeh_sampledata = "2026.3.*"
+
+[feature.dashboard.tasks]
+dashboard = { cmd = "jupyter lab dashboard.ipynb", cwd = "dashboard", description = "Start JupyterLab with the dashboard notebook" }
+
+# -- Environments ------------------------------------------------------------------
+
+[environments]
+default = { features = ["docs", "lint"], solve-group = "default" }
+docs = { features = ["docs"], solve-group = "default" }
+lint = { features = ["lint"], solve-group = "default" }
+dashboard = ["dashboard"]
