@@ -33,17 +33,23 @@ lint-install = { cmd = "pre-commit install", description = "Install the pre-comm
 
 # -- Dashboard ---------------------------------------------------------------------
 
-[feature.dashboard]
-channels = ["conda-forge", "bokeh/label/dev"]
-
 [feature.dashboard.dependencies]
-bokeh = { version = "==4.0.0.dev11", channel = "bokeh/label/dev" }
 pandas = "2.2.*"
 jupyterlab = "*"
 bokeh_sampledata = "2026.3.*"
+nodejs = ">=20"  # needed to compile BokehJS when building Bokeh from source
+
+[feature.dashboard.pypi-dependencies]
+# Bokeh built from the GitHub default branch; the resolved commit is pinned in pixi.lock
+bokeh = { git = "https://github.com/bokeh/bokeh.git" }
+
+[feature.dashboard.activation.env]
+# Use the BokehJS bundled with the source build, not the CDN (which only has released dev builds)
+BOKEH_RESOURCES = "inline"
 
 [feature.dashboard.tasks]
 dashboard = { cmd = "jupyter lab dashboard.ipynb", cwd = "dashboard", description = "Start JupyterLab with the dashboard notebook" }
+bokeh-update = { cmd = "pixi update -e dashboard bokeh", description = "Rebuild Bokeh from the latest commit on its GitHub default branch" }
 
 # -- Environments ------------------------------------------------------------------
 
