@@ -28,7 +28,6 @@ exclude_patterns = []
 html_theme = "pydata_sphinx_theme"
 html_title = "Bokeh Accessibility Audit"
 
-html_static_path = ['_static']
 
 html_theme_options = {
   "show_toc_level": 2,
