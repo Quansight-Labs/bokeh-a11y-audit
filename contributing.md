@@ -42,27 +42,31 @@ For major updates to the documentation website, it's useful to test your contrib
    git clone https://github.com/<your_username>/bokeh-a11y-audit.git
    ```
 
-2. Create a [conda](https://docs.conda.io/projects/conda/en/stable/#) environment with the required dependencies and activate it:
-
-   ```sh
-   conda env create -f environment-docs.yaml
-   conda activate bokeh-a11y-docs
-   ```
+2. [Install `pixi`](https://pixi.prefix.dev/latest/installation/) if needed.
+   All environments and tasks for this repository are defined in the top-level [`pixi.toml`](pixi.toml).
+   Pixi creates the required environments automatically the first time you run a task.
 
 3. Install pre-commit hooks (for linting and formatting):
 
    ```sh
-   pre-commit install
+   pixi run lint-install
    ```
+
+   You can also run all the hooks manually with `pixi run lint`.
 
 4. Start a live deployment of the documentation website:
 
    ```sh
-   sphinx-autobuild source build/html
+   pixi run docs-serve
    ```
 
    Your local website will be available at [localhost:8000](http://127.0.0.1:8000).
    This site is re-built when you save local changes.
+
+   To build the website once, without the live server, run `pixi run docs-build`.
+   The output is written to `build/html`.
+
+Run `pixi task list` to see all the available tasks.
 
 ## Contribute to the dashboard
 
