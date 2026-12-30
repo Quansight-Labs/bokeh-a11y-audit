@@ -12,7 +12,6 @@ Target pointer interaction size.
 
 Annotations pass for both the interactive legend and hover cursor target pointer sizes (tooltip activation target) when the corresponding element is configured with the `hit_dilation` keyword argument. This means that rendered interactive visualization elements that are smaller than 24x24 can be set to have larger activation targets.
 
-
 Legend labels: Pass at 94.39 x 24.
 
 Hover tooltip: Configurable via `hit_dilation` kwarg.
