@@ -51,7 +51,7 @@ The help (question mark) plot tool links to updated plot tool documentation that
 
 (If there is already a github issue created for this test or a related test, it will be listed here.)
 
-* [Create documentation for plot readers](https://github.com/bokeh/bokeh/issues/14474)
+- [Create documentation for plot readers](https://github.com/bokeh/bokeh/issues/14474)
 
 ## Technical Details
 

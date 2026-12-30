@@ -41,7 +41,7 @@ See "User's text adjustments are not respected", "Contrast and textures cannot b
 
 (If there is already a github issue created for this test or a related test, it will be listed here.)
 
-* [Theming goals for Bokeh 4.0](https://github.com/bokeh/bokeh/issues/15951)
+- [Theming goals for Bokeh 4.0](https://github.com/bokeh/bokeh/issues/15951)
 
 ## Technical Details
 

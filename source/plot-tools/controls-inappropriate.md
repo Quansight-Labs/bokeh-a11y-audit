@@ -10,7 +10,7 @@ Controls are appropriate.
 
 ## Results Summary
 
-Plot tools fail for irrelevant functionality. For example, we chose the wheel zoom and panning. Users are able to zoom so far out that they can lose the data and not easily be able to return. 
+Plot tools fail for irrelevant functionality. For example, we chose the wheel zoom and panning. Users are able to zoom so far out that they can lose the data and not easily be able to return.
 
 This currently cannot be tested with SR because the tools cannot be accessed as buttons.
 
