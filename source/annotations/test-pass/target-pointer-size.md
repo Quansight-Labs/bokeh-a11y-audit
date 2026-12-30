@@ -10,7 +10,8 @@ Target pointer interaction size.
 
 ## Results Summary
 
-Annotations pass for both the interactive legend and hover cursor target pointer sizes. The tooltip can be configured to be shown without a pixel-precise based hover on the size of the element rendered via the `hit_dilation` kwarg, meaning that rendered interactive visualization elements that are smaller than 24x24 can pass (even lines when setting `hit_dilation=12`).
+Annotations pass for both the interactive legend and hover cursor target pointer sizes (tooltip activation target) when the corresponding element is configured with the `hit_dilation` keyword argument. This means that rendered interactive visualization elements that are smaller than 24x24 can be set to have larger activation targets.
+
 
 Legend labels: Pass at 94.39 x 24.
 
