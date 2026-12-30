@@ -11,18 +11,19 @@ Low contrast on interactive elements.
 ## Results Summary
 
 Plot tools fail for minimum contrast on interactive elements. Results are 2.65:1, 1.42:1, and 1.86:1 (respectively to image evidence below.)
+Results are 6.43:1 (pass), 1.42:1 (fail), and 6.61:1 (pass) (respectively to image evidence below.)
 
 ## Expected Behavior (Pass/Fail)
 
-- _FAIL_ - We would expect interactive elements to pass a contrast ratio of 3:1 for the new state change against its previous state.
+- _FAIL_ - We would expect interactive elements to pass a contrast ratio of 3:1 for the new hover state change against its previous state.
 
 ## Image or Video of Failure
 
-```{figure} ./assets/plot-tools_contrast-interactive_1.png
+```{figure} ./assets/plot-tools_contrast-interactive_1_pass.png
 :width: 100%
-:alt: A scatter plot is shown. A plotting tool button is toggled on on the right. The contrast checking score is shown on the bottom left corner (fails).
+:alt: A scatter plot is shown. A plotting tool button is toggled on on the right. The contrast checking score is shown on the left (passes).
 
-A scatter plot is shown. A plotting tool button is toggled active on the right. The contrast checking score is shown on the bottom left corner (fails).
+A scatter plot is shown. A plotting tool button is toggled active on the right. The contrast checking score is shown on the left (passes).
 ```
 
 ```{figure} ./assets/plot-tools_contrast-interactive_2.png
@@ -32,11 +33,11 @@ A scatter plot is shown. A plotting tool button is toggled active on the right. 
 A scatter plot is shown. A plotting tool button has a mouse hover highlight on the right, while the contrast checking score is shown on the bottom left corner (fails).
 ```
 
-```{figure} ./assets/plot-tools_contrast-interactive_3.png
+```{figure} ./assets/plot-tools_contrast-interactive_3_pass.png
 :width: 100%
-:alt: A scatter plot is shown. A plotting tool button is selected, toggled on, and has a mouse hover on the right highlight. The contrast checking score is shown on the bottom left corner (fails).
+:alt: A scatter plot is shown. A plotting tool button is selected, toggled on, and has a mouse hover on the right highlight. The contrast checking score is shown on the left (passes).
 
-A scatter plot is shown. A plotting tool button is selected, toggled "on", and has a mouse hover on the right highlight. The contrast checking score is shown on the bottom left corner (fails).
+A scatter plot is shown. A plotting tool button is selected, toggled "on", and has a mouse hover on the right highlight. The contrast checking score is shown on the left (passes).
 ```
 
 ## Steps to Reproduce
@@ -63,7 +64,7 @@ See "Low contrast (critical)" evidence.
 - WCAG Color Contrast checker extension
 - Windows 11 Build 22631.3958
 
-_Updated as of: August 2nd, 2024_
+_Updated as of: December 30, 2026_
 
 ## Notes
 

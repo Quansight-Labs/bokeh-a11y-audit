@@ -45,16 +45,20 @@ Note that "No explanation for purpose or how to read" may appear identical at fi
 - **Cues and instructions are not provided**: Instructions must be provided that helps someone figure out _how_ to use things that are interactive. For interactive tools that require anything other than standard input (such as inputting text, clicking/pressing a button, visiting somewhere with a link, etc), users should have instructions available somewhere that help them actually perform the relevant actions.
 - **Interactive context is not clear**: This is only relevant for communicating interactivity and change that happens _during_ interaction and when that change takes places somewhere other than the current interaction location. A common example of this is cross-filtering, where using a lasso or selection on one chart changes another chart elsewhere. This change will need to be communicated to users, especially screen reader users.
 
+The help (question mark) plot tool links to updated plot tool documentation that includes explanations for plot readers.
+
 ## Known or Documented Issues
 
 (If there is already a github issue created for this test or a related test, it will be listed here.)
+
+* [Create documentation for plot readers](https://github.com/bokeh/bokeh/issues/14474)
 
 ## Technical Details
 
 - Chrome Version 127.0.6533.120 (64-bit)
 - Windows 11 Build 22631.4037
 
-_Updated as of: August 16th, 2024_
+_Updated as of: December 30, 2026_
 
 ## Notes
 

@@ -16,9 +16,13 @@ Plot tools fail for no interaction cues or instructions. There are no explanatio
 
 It is especially worse for screen readers as the toolbar icons are not even explained as interactive buttons (missing low level semantics). This will be mentioned again in future tests related to semantics/conforming to standard use of HTML materials.
 
+<!-- TODO: Update PR link with docs page when released -->
+
+New documentation aimed at [plot readers, including updated plot tools documentation (accessible via the help plot tool )](https://github.com/bokeh/bokeh/pull/15740) provides some explanation for mouse-click and keyboard-only users.
+
 ## Expected Behavior (Pass/Fail)
 
-- _FAIL_ - We would expect interactive controls to be clearly explained for each modal input type. This fails for mouse-click, keyboard-only, and a screen readers that we are testing.
+- _FAIL_ - We would expect interactive controls to be clearly explained for each modal input type. This fails for screen readers that we are testing. It partially fails for mouse-click and keyboard-only, as the docs are reachable only though the help icon.
 
 ## Image or Video of Failure
 
@@ -57,7 +61,7 @@ Note that "No explanation for purpose or how to read" may appear identical at fi
 - JAWS 2023.2402.1
 - Windows 11 Build 22631.3958
 
-_Updated as of: August 2nd, 2024_
+_Updated as of: December 30, 2026_
 
 ## Notes
 
