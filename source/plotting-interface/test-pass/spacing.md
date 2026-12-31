@@ -10,19 +10,19 @@ Spacing is appropriate.
 
 ## Results Summary
 
-The bar chart fails for spacing.
+Pass
 
 ## Expected Behavior (Pass/Fail)
 
-- _FAIL_ - At least 1 pixel visual and interactive gap should be provided between interactive elements that are categorically different. For clustering and encodings where non-interactive elements overlap, this test is not relevant.
+- _PASS_ - At least 1 pixel visual and interactive gap should be provided between interactive elements that are categorically different. For clustering and encodings where non-interactive elements overlap, this test is not relevant.
 
 - Use of white space and other forms of padded, structured spacing should be appropriate. Too much or too little white space on charts with intervals (like a bar chart with thin bars and large gaps or vice a versa) can cause perceivable and understandable issues.
 
 ## Image or Video of Failure
 
 <figure>
-    <img width="803" alt="A bar chart is shown. A red box is highlighting two bars that are side-by-side and are the same color. There is no spacing be tween the two, making it almost appear as one large bar (fails)." src="./assets/plotting-interface_spacing.png">
-    <figcaption>A bar chart is shown. A red box is highlighting two bars that are side-by-side and the same color. There is no spacing be tween the two, making it almost appear as one large bar (fails).</figcaption>
+    <img width="803" alt="A bar chart is shown. There is border and spacing between bars, and the space is minimal clearly less than 50% of the bar's width (passes)." src="./assets/plotting-interface_spacing_pass.png">
+    <figcaption>A bar chart is shown. There is border and spacing between bars, and the space is minimal clearly less than 50% of the bar's width (passes).</figcaption>
 </figure>
 
 ## Steps to Reproduce
@@ -46,7 +46,7 @@ See "Meaningful elements can be distinguished from each other" evidence about bo
 - Chrome Version 128.0.6613.120 (64-bit)
 - Windows 11 Build 22631.3958
 
-_Updated as of: September 10th, 2024_
+_Updated as of: December 30, 2026_
 
 <!-- ## Notes
 A seasoned SR (screen reader) user could have the knowledge to navigate and explore webpages and graphs with more nuance, whether through manual mode switching, certain key shortcuts, etc. These tests are done by a sighted user with the SR’s default options and performed as if a new or beginner user is interacting with these elements. We would expect that all users could be able to navigate smoothly, regardless of experience levels.  -->

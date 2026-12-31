@@ -10,15 +10,17 @@ Meaningful elements can be distinguished from each other.
 
 ## Results Summary
 
-Plotting interface fails for the bar chart and for the scatter plot. The bar chart elements have no spacing or border.
+Passes
 
-The scatter plot may conditionally pass or fail, depending on the intent. From it's default view, the three categories show clusters - which might be the important meaning. But while the data points are different patterns for each category, the color and size makes it difficult to discern them from one another. (See "Notes" section below.)
+The bar chart elements have spacing and border.
+
+The scatter plot distinguishes groups via color and shape.
 
 ## Expected Behavior (Pass/Fail)
 
-- _FAIL_ - Adjacent elements must have at least 1px white space between them (like stacked bars or pie charts where elements “touch”). Text (any) must not be obscured or overlapped by any other elements.
+- _PASS_ - Adjacent elements must have at least 1px white space between them (like stacked bars or pie charts where elements “touch”). Text (any) must not be obscured or overlapped by any other elements.
 
-## Image or Video of Failure
+<!-- ## Image or Video of Failure
 
 Figure 1: Bar chart
 
@@ -36,7 +38,7 @@ Figure 2: Scatter plot
 :alt: A scatter plot is shown. A red circle is highlighting an area with three data sets differentiated by squares, circles, and triangles. From this view, it is hard to tell the patterns apart - they all look similar (fails).
 
 A scatter plot is shown. A red circle is highlighting an area with three data sets differentiated by squares, circles, and triangles. From this view, it is hard to tell the patterns apart - they all look similar (fails).
-```
+``` -->
 
 ## Steps to Reproduce
 
@@ -62,12 +64,12 @@ See "Low contrast" and "Information Complexity."
 - Chrome Version 128.0.6613.120 (64-bit)
 - Windows 11 Build 22631.3958
 
-_Updated as of: September 10th, 2024_
+_Updated as of: December 30, 2026_
 
-## Notes
+<!-- ## Notes
 
 We lean towards a failing if anything is questionable. For the scatter plot - there is no standard qualitative or quantitative test for whether shapes can easily be distinguished from one another.
 
 Since we don't have a standard, testing for shape-distinguishability isn't written in as something we explicitly test for in Chartability. However, we're failing primarily based on how this scatterplot feels, which is that it feels hard to differentiate these shapes apart.
 
-Scatterplots are tricky because sometimes you actually _want_ the scatterplot elements to sort of "construct" a whole picture in aggregate, that is to say that plotting elements together, with overlap, is actually _intended_ as a proxy for density. So sometimes scatterplots ca get a soft pass (or fail) for this reason. But in this case, there are 3 separate categories shown in the default view and they are pretty hard to tell apart. A posteriori someone could tell them apart (after using the dropdown to subselect), but this means that the initial view isn't too useful and could likely cause confusion or even be misleading as a default pattern.
+Scatterplots are tricky because sometimes you actually _want_ the scatterplot elements to sort of "construct" a whole picture in aggregate, that is to say that plotting elements together, with overlap, is actually _intended_ as a proxy for density. So sometimes scatterplots ca get a soft pass (or fail) for this reason. But in this case, there are 3 separate categories shown in the default view and they are pretty hard to tell apart. A posteriori someone could tell them apart (after using the dropdown to subselect), but this means that the initial view isn't too useful and could likely cause confusion or even be misleading as a default pattern. -->
