@@ -13,9 +13,6 @@ audit as part of the
 **Accessible interactive data visualizations in Python with Bokeh** grant funded by the
 [CZI EOSS Cycle 6](https://chanzuckerberg.com/eoss/).
 
-🗂️ Grant progress and deliverables are tracked in the
-[Quansight-Labs/czi-bokeh-mgmt repository](https://github.com/Quansight-Labs/czi-bokeh-mgmt).
-
 ## Contents 🗃️
 
 - [Accessibility audit findings](./source/): audits are organised in subdirectories
@@ -29,17 +26,18 @@ audit as part of the
 
 Key people involved in this project are:
 
+- Daniel Althviz (@dalthviz) - Software Engineer at Quansight, PBC, Dev Team Member of Bokeh
 - Frank Elavsky (@frankelavsky) - PhD student and researcher at [Human-Computer Interaction Institute](https://hcii.cmu.edu/)
   at [Carnegie Mellon University](https://www.cmu.edu/)
-- Gabriel Fouasnon (@gabalafou) - Senior Software Engineer at Quansight Labs
+- Gabriel Fouasnon (@gabalafou) - Formerly Senior Software Engineer at Quansight, PBC
 - Mateusz Paprocki (@mattpap) - Open Source Software Engineer at Anaconda, Co-creator
   and Core Team Member of Bokeh
-- Pavithra Eswaramoorty (@pavithraes) - Developer Advocate at Quansight, Core Team
+- Pavithra Eswaramoorty (@pavithraes) - Senior Developer Advocate at Quansight, PBC, Core Team
   Member of Bokeh
 - Philipp Rudiger (@philippjfr) - Principal Software Engineer at Anaconda, Core Team
   Member of Bokeh
-- Smera Goel (@smeragoel) - UI/UX Designer at Quansight Labs
-- Tania Allard (@trallard) - Co-director at Quansight Labs
+- Smera Goel (@smeragoel) - Senior UI/UX Designer at Quansight, PBC
+- Tania Allard (@trallard) - Co-director at Quansight, PBC
 
 This project is funded by the [CZI Science EOSS](https://chanzuckerberg.com/eoss/)
 program (Cycle 6).
