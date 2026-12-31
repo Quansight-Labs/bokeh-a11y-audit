@@ -65,7 +65,7 @@ See "Low contrast interactive elements (critical)" and "Low contrast (critical)"
 - WCAG Color Contrast checker extension
 - Windows 11 Build 22631.3958
 
-_Updated as of: August 2nd, 2024_
+_Updated as of: December 30, 2026_
 
 ## Notes
 
