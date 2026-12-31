@@ -55,7 +55,7 @@ Interactive context: when interactions change things around the interaction loca
 
 ## Known or Documented Issues
 
-* [Create documentation for plot readers](https://github.com/bokeh/bokeh/pull/15740/changes)
+- [Create documentation for plot readers](https://github.com/bokeh/bokeh/pull/15740/changes)
 
 ## Technical Details
 
