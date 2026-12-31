@@ -18,9 +18,8 @@ This currently cannot be tested with SR because the tools cannot be accessed as 
 
 - _PASS_ - We would expect the tools functionality to match the analytical goals of the particular environment they are being used in.
 
-## Image or Video of Failure
+## Image or Video of Pass
 
-```{video} ../assets/plot-tools_controls-inappropriate_pass.mp4
 :width: 100%
 :playsinline:
 ```

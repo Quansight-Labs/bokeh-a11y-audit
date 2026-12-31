@@ -17,7 +17,7 @@ Results are 6.43:1 (pass), 1.42:1 (fail), and 3.82:1 (pass) (respectively to ima
 
 - _FAIL_ - We would expect interactive elements to pass a contrast ratio of 3:1 for the new hover state change against its previous state.
 
-## Image or Video of Failure
+## Image or Video of Pass
 
 ```{figure} ./assets/plot-tools_contrast-interactive_1_pass.png
 :width: 100%

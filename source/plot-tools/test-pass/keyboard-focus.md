@@ -16,7 +16,7 @@ Plot tools pass for minimum contrast and border size for focus indicators. Resul
 
 - _PASS_ - We would expect focus indicators to pass a minimum contrast ratio of 3:1 when focused or unfocused, and a border size of at least 2px.
 
-## Image or Video of Failure
+## Image or Video of Pass
 
 ```{figure} ../assets/plot-tools_keyboard-focus_pass.png
 :width: 100%
