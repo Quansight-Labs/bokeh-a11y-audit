@@ -24,6 +24,7 @@ This currently cannot be tested with SR because the tools cannot be accessed as 
 :width: 100%
 :playsinline:
 ```
+
 A scatter plot is shown. The plot tool called "Wheel zoom" is selected. Using the mouse scroll wheel, the user is unable to zoom in too much or zoom out beyond the area covered by the data points. Then, the "Pan" tool is slected and the user is unable to pan beyond the data points using the mouse.
 
 ## Steps to Reproduce
