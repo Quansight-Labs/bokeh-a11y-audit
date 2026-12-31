@@ -1,6 +1,6 @@
 # Bokeh dashboard for accessibility audit
 
-This repository contains assets and artefacts related to Bokeh accessibility audits:
+This directory contains assets and artefacts related to Bokeh accessibility audits:
 
 - [A dashboard with commonly used Bokeh plot elements](./dashboard.ipynb).
 
@@ -10,15 +10,15 @@ This dashboard can be accessed at <https://quansight-labs.github.io/bokeh-a11y-a
 
 1. Clone the repository: `git clone https://github.com/Quansight-Labs/bokeh-a11y-audit.git`
 
-2. Navigate to the dashboard folder: `cd bokeh-a11y-audit/dashboard`
+2. [Install `pixi`](https://pixi.prefix.dev/latest/installation/) if needed
 
-3. Install `conda` if needed and create a `conda` environment with the required packages: `conda env create -f environment-dashboard.yaml`
+3. Navigate to the repository: `cd bokeh-a11y-audit`
 
-4. Activate the environment: `conda activate bokeh-dashboard`
+4. Start the dashboard: `pixi run dashboard`
 
-5. Start JupyterLab: `jupyter lab`
+The dashboard environment is defined in the top-level [`pixi.toml`](../pixi.toml).
 
-6. Run and update the code in `dashboard.ipynb`.
+A Jupyter Lab session launches with `dashboard.ipynb`, run the notebook to generate various bokeh plots and the overall dashboard.
 
 ## Deploy dashboard with GitHub pages
 

@@ -10,19 +10,19 @@ Color Contrast.
 
 ## Results Summary
 
-Plot tool icons fail minimum contrast. Results are 2.46:1.
+Plot tool icons pass minimum contrast. Results are 4.5:1.
 
 ## Expected Behavior (Pass/Fail)
 
-- _FAIL_ - We would expect interactive elements to pass a contrast ratio of either 4.5:1 for text or 3:1 for graphics.
+- _PASS_ - We would expect interactive elements to pass a contrast ratio of either 4.5:1 for text or 3:1 for graphics.
 
 ## Image or Video of Failure
 
-```{figure} ./assets/plot-tools_color-contrast.png
+```{figure} ../assets/plot-tools_color-contrast_pass.png
 :width: 100%
-:alt: A color scatter plot is shown. A plotting tool button is highlighted on the right, while the contrast checking score is shown on the bottom left corner (fails).
+:alt: A line plot is shown. A plotting tool button is highlighted on the right, while the contrast checking score is shown on left (passes).
 
-A color scatter plot is shown. A plotting tool button is highlighted on the right, while the contrast checking score is shown on the bottom left corner (fails).
+A line plot is shown. A plotting tool button is highlighted on the right, while the contrast checking score is shown on the left (passes).
 ```
 
 ## Steps to Reproduce
@@ -49,7 +49,7 @@ Low contrast minimums [https://chartability.github.io/POUR-CAF/#**lowcontrast\_*
 - WCAG Color Contrast checker extension
 - Windows 11 Build 22631.3958
 
-_Updated as of: August 2nd, 2024_
+_Updated as of: December 30, 2026_
 
 ## Notes
 

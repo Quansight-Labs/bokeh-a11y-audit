@@ -41,13 +41,15 @@ See "User's text adjustments are not respected", "Contrast and textures cannot b
 
 (If there is already a github issue created for this test or a related test, it will be listed here.)
 
+- [Theming goals for Bokeh 4.0](https://github.com/bokeh/bokeh/issues/15951)
+
 ## Technical Details
 
 - Chrome Version 128.0.6613.85 (64-bit)
 - Windows high contrast theme
 - Windows 11 Build 22631.3958
 
-_Updated as of: August 27th, 2024_
+_Updated as of: December 30, 2026_
 
 ## Notes
 

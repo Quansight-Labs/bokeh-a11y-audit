@@ -1,7 +1,8 @@
 ---
-html_meta:
-  "property=og:description": "Plotting interface accessibility audit results"
-  "description": "Plotting interface accessibility audit results"
+myst:
+  html_meta:
+    "property=og:description": "Plotting interface accessibility audit results"
+    "description": "Plotting interface accessibility audit results"
 ---
 
 # Plotting interface

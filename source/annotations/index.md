@@ -1,7 +1,8 @@
 ---
-html_meta:
-  "property=og:description": "Plot annotations accessibility audit results"
-  "description": "Plot annotations accessibility audit results"
+myst:
+  html_meta:
+    "property=og:description": "Plot annotations accessibility audit results"
+    "description": "Plot annotations accessibility audit results"
 ---
 
 # Annotations
