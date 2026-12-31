@@ -10,7 +10,7 @@ Keyboard focus indicator.
 
 ## Results Summary
 
-Plot tools pass for minimum contrast and border size for focus indicators. Results for contrast are  6.43:1 and 3.82:1 (respectively to image evidence below.) Result for focused border size is 2px (configurable by plot creators via a CSS variables).
+Plot tools pass for minimum contrast and border size for focus indicators. Results for contrast are 6.43:1 and 3.82:1 (respectively to image evidence below.) Result for focused border size is 2px (configurable by plot creators via a CSS variables).
 
 ## Expected Behavior (Pass/Fail)
 
