@@ -10,30 +10,30 @@ Information complexity is appropriate.
 
 ## Results Summary
 
-Plotting interface fails for the scatter plot and bar chart.
+Plotting interface passes for the scatter plot and bar chart.
 
-Scatter plot: While the chart's sub-view passes (figure 2), the default view could fail because the encoded categories are hard to tell apart (figure 1). This creates more complexity.
+Scatter plot: The chart's sub-view passes (figure 2). The default view passes because the encoded categories are can be distinguished by color (figure 1).
 
-Bar chart: The lack of spacing for the bars in the chart create complexity.
+Bar chart: The spacing & border for the bars in the chart helps.
 
 ## Expected Behavior (Pass/Fail)
 
-- _FAIL_ - Information complexity must be appropriate to the task or goal of the visual. Often, this is an issue when charts have too many different kinds of information encoded (note that this isn't the same as density). Chart must not have more than one Y or X axis without first presenting two charts separately. Chart must not encode along a third spatial dimension (z axis) unless the data itself is 3D (spatial, modeling, etc). Chart should not contain more than 5 data categories.
+- _PASS_ - Information complexity must be appropriate to the task or goal of the visual. Often, this is an issue when charts have too many different kinds of information encoded (note that this isn't the same as density). Chart must not have more than one Y or X axis without first presenting two charts separately. Chart must not encode along a third spatial dimension (z axis) unless the data itself is 3D (spatial, modeling, etc). Chart should not contain more than 5 data categories.
 
 ## Image or Video of Failure
 
 Figure 1
 
-```{figure} ./assets/plotting-interface_information-complexity_1.png
+```{figure} ../assets/plotting-interface_information-complexity_1_pass.png
 :width: 100%
-:alt: A scatter plot is shown. In the chart's upper tab, 'All Species' is selected. Three categories are shown, but are hard to differentiate from one another based on their color and patterns.
+:alt: A scatter plot is shown. In the chart's upper tab, 'All Species' is selected. Three categories are shown, and can be differentiated from one another based on their color and patterns.
 
-A scatter plot is shown. Three categories are shown, but are hard to differentiate from one another based on their color and patterns.
+A scatter plot is shown. Three categories are shown, and can be differentiated from one another based on their color and patterns.
 ```
 
 Figure 2
 
-```{figure} ./assets/plotting-interface_information-complexity_2.png
+```{figure} ../assets/plotting-interface_information-complexity_2.png
 :width: 100%
 :alt: A scatter plot is shown. In the chart's upper tab, 'Selected Spiecies' is selected. One category of data is shown and is signified by a blue square pattern.
 
@@ -77,7 +77,7 @@ See "Spacing is inapproriate" evidence.
 - Hemingway Editor browser app
 - Windows 11 Build 22631.3958
 
-_Updated as of: September 18th, 2024_
+_Updated as of: December 30, 2026_
 
 <!-- ## Notes
 A seasoned SR (screen reader) user could have the knowledge to navigate and explore webpages and graphs with more nuance, whether through manual mode switching, certain key shortcuts, etc. These tests are done by a sighted user with the SR’s default options and performed as if a new or beginner user is interacting with these elements. We would expect that all users could be able to navigate smoothly, regardless of experience levels.  -->

@@ -11,17 +11,18 @@ Color Contrast.
 ## Results Summary
 
 Plotting interface has failures for minimum contrast.
+
 Text: The table's numbered column fails at 1.6. All other text passes.
 
 Axes: Grid lines fail at 1.17. Main axes pass.
 
-Line charts: Fail at 2.87.
+Line charts: Pass at 4.82.
 
 Table: Fails contrast for selection highlight at 1.07.
 
-Bar chart: The first 5/10 colors fail contrast against a white backdrop (starting at the top and working down). Fails are as follows: 1.26, 1.58, 2, 2.56, and 3.4.
+Bar chart: Passes with black borders and white space between bars. 
 
-All colors fail for ordered pairs. See both "Problems.." sections below.
+Color bar: All colors fail for ordered pairs. See both "Problems.." sections below.
 
 Scatter plot: Passes.
 
@@ -62,11 +63,11 @@ A line chart is shown. A color selection dropper is highlighting a gride line wi
 
 Figure 2: Line charts
 
-```{figure} ./assets/plotting-interface_color-contrast_2.png
+```{figure} ./assets/plotting-interface_color-contrast_2_pass.png
 :width: 100%
-:alt: A line chart is shown. A color selection dropper is highlighting a data line within the chart. The contrast checking score of 4.01 is shown on the bottom left corner (fails).
+:alt: A line chart is shown. A color selection dropper is highlighting a data line within the chart. The contrast checking score of 4.82:1 is shown on the left (passes).
 
-A line chart is shown. A color selection dropper is highlighting a data line within the chart. The contrast checking score of 4.01 is shown on the bottom left corner (fails).
+A line chart is shown. A color selection dropper is highlighting a data line within the chart. The contrast checking score of 4.82:1 is shown on the left (passes).
 ```
 
 Figure 3: Table
@@ -87,11 +88,11 @@ Figure 4 and 5: Bar Chart
 A color bar chart is shown. A color selection dropper is highlighting the first bar color on the legend. The contrast checking score of 1.26 is shown on the bottom left corner (fails).
 ```
 
-```{figure} ./assets/plotting-interface_color-contrast_4.png
+```{figure} ./assets/plotting-interface_color-contrast_4_pass.png
 :width: 100%
-:alt: A color bar chart is shown. The contrast checking score of 1.25 is shown on the bottom left, comparing two colors right next to one another (fails).
+:alt: A color bar chart is shown. The contrast checking score of 16.63 is shown on the left, comparing the lightest color and the black border (passes).
 
-A color bar chart is shown. The contrast checking score of 1.25 is shown on the bottom left, comparing two colors right next to one another (fails).
+A color bar chart is shown. The contrast checking score of 16.63 is shown on the left, comparing the lightest color and the black border (passes).
 ```
 
 ## Steps to Reproduce
@@ -118,7 +119,7 @@ See "Plot tools" contrast evidence.
 - WCAG Color Contrast checker extension
 - Windows 11 Build 22631.3958
 
-_Updated as of: September 10th, 2024_
+_Updated as of: December 30, 2026_
 
 <!-- ## Notes
 A seasoned SR (screen reader) user could have the knowledge to navigate and explore webpages and graphs with more nuance, whether through manual mode switching, certain key shortcuts, etc. These tests are done by a sighted user with the SR’s default options and performed as if a new or beginner user is interacting with these elements. We would expect that all users could be able to navigate smoothly, regardless of experience levels.  -->

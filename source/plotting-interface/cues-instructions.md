@@ -14,7 +14,9 @@ If chart has any interactive capabilities at all, it must be explained somewhere
 
 Plotting interface passes for explanations of any interactive elements. There is a description before the chart that states what is part of each chart and some idea of any interactive elements, like the scatter plot's dropdown widgets.
 
-That being said, it is assumed that this was added specifically to add context for me (as the auditor) and is not something generally part of the plotting interface. For that reason, I'm giving this a pre-emptive failure because there doesn't seem to be guardrails
+That being said, it is assumed that this was added specifically to add context for me (as the auditor) and is not something generally part of the plotting interface. For that reason, I'm giving this a pre-emptive failure because there doesn't seem to be guardrails.
+
+Note that [best practices for creating accessible plots includes guidance for text descriptions](https://github.com/bokeh/bokeh/pull/16142), which is helpful.
 
 ## Expected Behavior (Pass/Fail)
 
@@ -44,7 +46,7 @@ No interaction cues or instructions (critical) [https://chartability.github.io/P
 - Chrome Version 129.0.6668.59 (64-bit)
 - Windows 11 Build 22631.3958
 
-_Updated as of: September 18th, 2024_
+_Updated as of: December 30, 2026_
 
 <!-- ## Notes
 Instructions or cues must be made available visually if the controls perform a visual function. Instructions must always be made available non-visually for screen reader use. Instructions can be provided but then be dismissable on future visits, for cases where the interface is assumed to be used more than once by the same person. In some cases, a simple link (such as before, beneath, or within the tools or a menu) can be provided that will take the user to a "how to use" or instructional area for learning.

@@ -10,30 +10,33 @@ Keyboard focus indicator.
 
 ## Results Summary
 
-Plotting interface fails for minimum contrast and border size for focus indicators, specifically for the data table and scatter plot's widgets. Results for contrast are 1.07:1 and 1.25:1 (respectively to image evidence below.) Result for focused border size is 1px.
+Plotting interface conditionally passes for minimum contrast and border size for focus indicators.
+This assumes accurate configuration by plot creators, but bokeh currently lacks guardrails.
+
+Results for contrast are 4.24:1 and 4.56:1 (respectively to image evidence below.) Result for focused border size is 2px.
 
 ## Expected Behavior (Pass/Fail)
 
-- _FAIL_ - We would expect focus indicators to pass a minimum contrast ratio of 3:1 when focused or unfocused, and a border size of at least 2px.
+- _CONDITIONAL PASS_ - We would expect focus indicators to pass a minimum contrast ratio of 3:1 when focused or unfocused, and a border size of at least 2px.
 
 ## Image or Video of Failure
 
 Figure 1
 
-```{figure} ./assets/plotting-interface_contrast-interactive-elements.png
+```{figure} ../assets/plotting-interface_contrast-interactive-elements_pass.png
 :width: 100%
-:alt: A data table is shown. A row is selected and highlighted. The contrast checking score is shown on the bottom left corner at 1:07:1 (fails).
+:alt: A data table is shown. A row is selected and highlighted. The contrast checking score is shown on the left at 4.24:1 (passes).
 
-A data table is shown. A row is selected and highlighted. The contrast checking score is shown on the bottom left corner at 1:07:1 (fails).
+A data table is shown. A row is selected and highlighted. The contrast checking score is shown on the left at 4.24:1 (passes).
 ```
 
 Figure 2
 
-```{figure} ./assets/plotting-interface_keyboard-focus.png
+```{figure} ../assets/plotting-interface_keyboard-focus_pass.png
 :width: 100%
-:alt: A scatter plot is shown. A category tab widget is selected and highlighted. The contrast checking score is shown on the bottom left corner at 1:25:1 (fails).
+:alt: A scatter plot is shown. A category tab widget is selected and highlighted. The contrast checking score is shown on the left at 4.56:1 (passes).
 
-A scatter plot is shown. A category tab widget is selected and highlighted. The contrast checking score is shown on the bottom left corner at 1:25:1 (fails).
+A scatter plot is shown. A category tab widget is selected and highlighted. The contrast checking score is shown on the left at 4.56:1 (passes).
 ```
 
 ## Steps to Reproduce
@@ -63,7 +66,7 @@ See "Plot tools: Keyboard focus indicator" evidence.
 - Chrome Version 129.0.6668.59 (64-bit)
 - Windows 11 Build 22631.3958
 
-_Updated as of: September 18th, 2024_
+_Updated as of: December 30, 2026_
 
 ## Notes
 
