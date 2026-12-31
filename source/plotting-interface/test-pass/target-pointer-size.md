@@ -14,20 +14,20 @@ Plotting interface's tooltip fails to have a large enough interaction target siz
 
 ## Expected Behavior (Pass/Fail)
 
-- _FAIL_ - We would expect interaction elements to have a minimum target size of 24 x 24px for mouse or touch modalities. We expect that elements with a visual space of less than 24 x 24px in size are still centered within a non-overlapping 24 x 24px interaction target area (even if invisible).
+- _PASS_ - We would expect interaction elements to have a minimum target size of 24 x 24px for mouse or touch modalities. We expect that elements with a visual space of less than 24 x 24px in size are still centered within a non-overlapping 24 x 24px interaction target area (even if invisible).
 
-## Image or Video of Failure
+## Image or Video of Pass
 
-```{figure} ./assets/plotting-interface_target-pointer-size.png
+```{figure} ../assets/plotting-interface_target-pointer-size_pass.png
 :width: 100%
-:alt: A line chart is shown with a tooltip being provided by a mouse hover event. The line is only 1 or 2px thick and is being hovered over perfectly by the mouse pointer to accomplish the tooltip appearance.
+:alt: A line chart is shown with a tooltip being provided by a mouse hover event. The line is only 1 or 2px thick and is not being hovered over perfectly by the mouse pointer to accomplish the tooltip appearance.
 
-A line chart is shown with a tooltip being provided by a mouse hover event. The line is only 1 or 2px thick and is being hovered over perfectly by the mouse pointer to accomplish the tooltip appearance.
+A line chart is shown with a tooltip being provided by a mouse hover event. The line is only 1 or 2px thick and is not being hovered over perfectly by the mouse pointer to accomplish the tooltip appearance.
 ```
 
-## Steps to Reproduce
+<!-- ## Steps to Reproduce
 
-Interact with all elements using a mouse pointer to find which are interactive (try hovering, clicking, and dragging). If an element is interactive, then measure the width and height of that element. If the element is not a simple square, rectangle, or circle, then attempt to measure the thinnest and thickest straight line intersections of that shape instead of width and height. Both the thinnest _and_ thickest dimensions must pass 24x24 pixels in size.
+Interact with all elements using a mouse pointer to find which are interactive (try hovering, clicking, and dragging). If an element is interactive, then measure the width and height of that element. If the element is not a simple square, rectangle, or circle, then attempt to measure the thinnest and thickest straight line intersections of that shape instead of width and height. Both the thinnest _and_ thickest dimensions must pass 24x24 pixels in size.-->
 
 ## Guidelines and Standards Used
 
@@ -41,10 +41,10 @@ N/A
 
 ## Technical Details
 
-- Chrome Version 129.0.6668.59 (64-bit)
-- Windows 11 Build 22631.3958
+- Chrome Version 159.0.8154.113 (64-bit)
+- Windows 10 Build 19045.7846
 
-_Updated as of: September 18th, 2024_
+_Updated as of: December 22nd, 2026_
 
 ## Notes
 
