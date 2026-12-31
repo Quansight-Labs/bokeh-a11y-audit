@@ -49,8 +49,11 @@ Cues and instructures: must help the user locate interactive capabilities and un
 
 Interactive context: when interactions change things around the interaction location, the context and change must be communicated through feedback.
 
-<!-- ## Known or Documented Issues
-(If there is already a github issue created for this test or a related test, it will be listed here.) -->
+## Known or Documented Issues
+
+(If there is already a github issue created for this test or a related test, it will be listed here.)
+
+- [Create documentation for plot readers](https://github.com/bokeh/bokeh/issues/14474)
 
 ## Technical Details
 

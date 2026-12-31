@@ -12,6 +12,10 @@ Visually apparent features and relationships are described.
 
 Annotations fail for providing minimum descriptions for visual features. The "Mean" span line on the bar chart is one such example. This annotation is great! But it isn't available to screen readers.
 
+Bokeh provides Div/Paragraph widgets (used currently to provide information to the auditer) to describe the plots. Additionally, there is [documentation to nudge plots creators to include text descriptions](https://github.com/bokeh/bokeh/pull/16142).
+
+However, there is no way for the description to be tied to the chart (like alt-text for screen readers), so fails the overall test.
+
 ## Expected Behavior (Pass/Fail)
 
 - _FAIL_ - Trends, clusters, patterns, outliers, or significant statistical semantics and findings that are considered “visually apparent” must be described through text at a minimum. Optionally, these features may also be exposed using sonification or tactile means or through other multi-sensory approaches.
@@ -45,7 +49,7 @@ See "Visual only" evidence.
 - Chrome Version 130.0.6723.59 (64-bit)
 - Windows 11 Build 22631.4317
 
-_Updated as of: October 22nd, 2024_
+_Updated as of: December 30, 2026_
 
 ## Notes
 
