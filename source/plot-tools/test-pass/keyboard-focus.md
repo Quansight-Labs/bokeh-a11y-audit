@@ -10,7 +10,7 @@ Keyboard focus indicator.
 
 ## Results Summary
 
-Plot tools pass for minimum contrast and border size for focus indicators. Results for contrast are 6.43:1 and 6.61:1(respectively to image evidence below.) Result for focused border size is 2px (configurable by plot creators with CSS variables).
+Plot tools pass for minimum contrast and border size for focus indicators. Results for contrast are  6.43:1 and 3.82:1 (respectively to image evidence below.) Result for focused border size is 2px (configurable by plot creators via a CSS variables).
 
 ## Expected Behavior (Pass/Fail)
 
@@ -18,36 +18,34 @@ Plot tools pass for minimum contrast and border size for focus indicators. Resul
 
 ## Image or Video of Failure
 
-<!-- TODO: Update -->
-
-```{figure} ./assets/plot-tools_keyboard-focus.png
+```{figure} ../assets/plot-tools_keyboard-focus_pass.png
 :width: 100%
-:alt: A screenshot of 4 blue squares are shown. Above the others is a black square that is highlighted, and says '1x1' pixel (fails).
+:alt: A screenshot of one highlighted plot tool with a purple focus ring. On the bottom right there two squares aligned with the top and bottom edge that says '2x2' pixel (passes).
 
-A screenshot of 4 blue squares are shown. Above the others is a black square that is highlighted, and says '1x1' pixel (fails).
+A screenshot of one highlighted plot tool with a purple focus ring. On the bottom right there two squares aligned with the top and bottom edge that says '2x2' pixel (passes).
 ```
 
-```{figure} ./assets/plot-tools_contrast-interactive_1.png
+```{figure} ../assets/plot-tools_contrast-interactive_1_pass.png
 :width: 100%
-:alt: A scatter plot is shown. A plotting tool button is toggled on on the right. The contrast checking score is shown on the bottom left corner (fails).
+:alt: A scatter plot is shown. A plotting tool button is toggled on on the right. The contrast checking score is shown on the left (passes).
 
-A scatter plot is shown. A plotting tool button is toggled active on the right. The contrast checking score is shown on the bottom left corner (fails).
+A scatter plot is shown. A plotting tool button is toggled active on the right. The contrast checking score is shown on the left (passes).
 ```
 
-```{figure} ./assets/plot-tools_contrast-interactive_3.png
+```{figure} ../assets/plot-tools_contrast-interactive_3_pass.png
 :width: 100%
-:alt: A scatter plot is shown. A plotting tool button is selected, toggled on, and has a mouse hover on the right highlight. The contrast checking score is shown on the bottom left corner (fails).
+:alt: A scatter plot is shown. A plotting tool button is selected, toggled on, and has a mouse hover on the right highlight. The contrast checking score is shown on the left (passes).
 
-A scatter plot is shown. A plotting tool button is selected, toggled "on", and has a mouse hover on the right highlight. The contrast checking score is shown on the bottom left corner (fails).
+A scatter plot is shown. A plotting tool button is selected, toggled "on", and has a mouse hover on the right highlight. The contrast checking score is shown on the left (passes).
 ```
 
 ## Steps to Reproduce
 
-For focus border size: Take a screenshot of the plot tool when the focused border is active, then paste into Figma. Using a rectangle figure too, create a 1x1 pixel box and compare to screenshot border.
+For focus border size: Take a screenshot of the plot tool when the focused border is active, then paste into Figma. Using a rectangle figure too, create a 2x2 pixel box and compare to screenshot border.
 
 For color contrast: Using a dropper tool to gather the color, compare the foreground color against the background color to calculate the contrast score.
 
-In this particular case, we tested the blue "selected" highlight of the icon against the full white background (1) and the blue "selected" highlight against the light-gray hover highlight (3). Avoiding aliased/partial pixels.
+In this particular case, we tested the blue "selected" highlight of the icon against the full white background (1) and the purple "selected" highlight against the light-gray hover highlight (3). Avoiding aliased/partial pixels.
 
 ## Guidelines and Standards Used
 

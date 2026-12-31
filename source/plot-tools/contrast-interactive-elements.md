@@ -10,8 +10,8 @@ Low contrast on interactive elements.
 
 ## Results Summary
 
-Plot tools fail for minimum contrast on interactive elements. Results are 2.65:1, 1.42:1, and 1.86:1 (respectively to image evidence below.)
-Results are 6.43:1 (pass), 1.42:1 (fail), and 6.61:1 (pass) (respectively to image evidence below.)
+Plot tools fail for minimum contrast on interactive elements.
+Results are 6.43:1 (pass), 1.42:1 (fail), and 3.82:1 (pass) (respectively to image evidence below.)
 
 ## Expected Behavior (Pass/Fail)
 
@@ -44,7 +44,7 @@ A scatter plot is shown. A plotting tool button is selected, toggled "on", and h
 
 Using a dropper tool to gather the color, compare the foreground color against the background color to calculate the contrast score.
 
-In this particular case, we tested the blue "selected" highlight of the icon against the full white background (1), the light-gray hover highlight against the full white background (2), and the blue "selected" highlight against the light-gray hover highlight (3). Avoiding aliased/partial pixels.
+In this particular case, we tested the blue "selected" highlight of the icon against the full white background (1), the light-gray hover highlight against the full white background (2), and the purple "selected" highlight against the light-gray hover highlight (3). Avoiding aliased/partial pixels.
 
 ## Guidelines and Standards Used
 
