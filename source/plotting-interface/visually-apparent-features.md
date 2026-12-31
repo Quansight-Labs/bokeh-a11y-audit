@@ -10,7 +10,11 @@ Visually apparent features and relationships are described.
 
 ## Results Summary
 
-First to note, nothing is describing the features in the charts. The line charts, for example, provide no text that the line trends up. The scatter plot does not describe itself as having 3 clusters or 3 different data sets. These details can only be visually seen or known. This makes it particularly a failure for SR users.
+<!-- First to note, nothing is describing the features in the charts. The line charts, for example, provide no text that the line trends up. The scatter plot does not describe itself as having 3 clusters or 3 different data sets. These details can only be visually seen or known. This makes it particularly a failure for SR users. -->
+
+Bokeh provides Div/Paragraph widgets (used currently to provide information to the auditer) to describe the plots. Additionally, there is [documentation to nudge plots creators to include text descriptions](https://github.com/bokeh/bokeh/pull/16142).
+
+However, there is no way for the description to be tied to the chart (like alt-text for screen readers), so fails the overall test.
 
 ## Expected Behavior (Pass/Fail)
 
@@ -44,7 +48,7 @@ See "No explanation for purpose or for how to read (critical)" and "No title, su
 - JAWS 2023.2402.1
 - Windows 11 Build 22631.3958
 
-_Updated as of: September 18th, 2024_
+_Updated as of: December 30, 2026_
 
 ## Notes
 

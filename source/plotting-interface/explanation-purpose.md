@@ -10,20 +10,20 @@ Explanation for purpose or for how to read.
 
 ## Results Summary
 
-Plotting interface fails to provide explanations for any of the charts.
+Plotting interface conditionally passes, as div/paragraphs can be used to provide explanations for any of the charts.
 
 ## Expected Behavior (Pass/Fail)
 
-- _FAIL_ - Chart should explain its purpose and how to read, use, and interpret it.
+- _CONDITIONAL PASS_ - Chart should explain its purpose and how to read, use, and interpret it.
 
-## Image or Video of Failure
+<!-- ## Image or Video of Failure
 
 ```{figure} ./assets/plotting-interface_explanation-purpose.png
 :width: 100%
 :alt: A screenshot of a bar chart is shown. While there is a tile and axes titles, there is no explanation for the chart or it's purpose with it.
 
 A screenshot of a bar chart is shown. While there is a tile and axes titles, there is no explanation for the chart or it's purpose with it.
-```
+``` -->
 
 <!-- ## Steps to Reproduce
 Navigate to the "Scatterplot" chart heading. -->
@@ -46,8 +46,11 @@ Note that "No explanation for purpose or how to read" may appear identical at fi
 - Chrome Version 129.0.6668.59 (64-bit)
 - Windows 11 Build 22631.3958
 
-_Updated as of: September 18th, 2024_
+_Updated as of: December 30, 2026_
 
 ## Notes
 
-This could conditionally pass depending on how you view it. I'm not sure if the plotting interface is responsible for also providing explanations for each chart's purpose and how to read, use, and interpret it. Users do need this, and I'm not sure where in our testing this will apply so I want to reiterate it here.
+<!--
+This could conditionally pass depending on how you view it. I'm not sure if the plotting interface is responsible for also providing explanations for each chart's purpose and how to read, use, and interpret it. Users do need this, and I'm not sure where in our testing this will apply so I want to reiterate it here. -->
+
+[Documentation for plot creators](https://github.com/bokeh/bokeh/pull/16142) mentions including relevant text descriptions for why and how to read the plots.

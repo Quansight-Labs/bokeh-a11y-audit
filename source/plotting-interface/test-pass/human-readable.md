@@ -10,15 +10,17 @@ Data in text is not human-readable.
 
 ## Results Summary
 
-Plotting interface fails for human-readability. When using the zoom tool features, the axes labels can become nonunderstandble both visually and logically (eg: the axis measurement becoming Year: 1988.2027845).
+Plotting interface passes for human-readability.
+
+Zooming in/out is bound to the data with a logical minimum, which keeps axes labels human-readable at all times.
 
 ## Expected Behavior (Pass/Fail)
 
-- _FAIL_ - Data must be formatted to be human-readable. All textual information displayed (in data labels, annotations, axes, tables, legends, etc) must be formatted to an understandable level of content (ie “human readable”). These formats must also be made into versions that can be read and parsed comfortably by screen readers. (For example: 6500000000 should be formatted to 6.5b visually and to “six point five billion” when used in screen reader labels and alt text.)
+- _PASS_ - Data must be formatted to be human-readable. All textual information displayed (in data labels, annotations, axes, tables, legends, etc) must be formatted to an understandable level of content (ie “human readable”). These formats must also be made into versions that can be read and parsed comfortably by screen readers.
 
-## Image or Video of Failure
+<!-- ## Image or Video of Failure -->
 
-Figure 1
+<!-- Figure 1
 
 ```{figure} ./assets/plotting-interface_human-readable_1.png
 :width: 100%
@@ -34,7 +36,7 @@ Figure 2
 :alt: A line chart is shown. A 'Wheel Zoom' tool has been used to continually zoom in on the chart, which changes the axes data accordingly. On the bottom of the chart, the axis labels have overlapped one another into one long text strand and become unreadable (fails).
 
 A line chart is shown. A 'Wheel Zoom' tool has been used to continually zoom in on the chart, which changes the axes data accordingly. On the bottom of the chart, the axis labels have overlapped one another into one long text strand and become unreadable (fails).
-```
+``` -->
 
 ## Steps to Reproduce
 
@@ -56,7 +58,7 @@ Data in text is not human-readable [https://chartability.github.io/POUR-CAF/#**d
 - JAWS 2023.2402.1
 - Windows 11 Build 22631.3958
 
-_Updated as of: September 18th, 2024_
+_Updated as of: December 30, 2026_
 
 <!-- ## Notes
 .. -->
