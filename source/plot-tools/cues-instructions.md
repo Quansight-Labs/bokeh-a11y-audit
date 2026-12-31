@@ -12,13 +12,15 @@ If chart has any interactive capabilities at all, it must be explained somewhere
 
 ## Results Summary
 
-Plot tools fail for no interaction cues or instructions. There are no explanations that there is a interactive toolbar or for what each tool is, what it does, how to access and what the different tool modes are, and how to use them once they are activated or engaged.
-
-It is especially worse for screen readers as the toolbar icons are not even explained as interactive buttons (missing low level semantics). This will be mentioned again in future tests related to semantics/conforming to standard use of HTML materials.
+Plot tools fail for no interaction cues or instructions.
 
 <!-- TODO: Update PR link with docs page when released -->
 
-New documentation aimed at [plot readers, including updated plot tools documentation (accessible via the help plot tool )](https://github.com/bokeh/bokeh/pull/15740) provides some explanation for mouse-click and keyboard-only users.
+New documentation aimed at [plot readers, including updated plot tools documentation (accessible via the help plot tool )](https://github.com/bokeh/bokeh/pull/15740) provides some explanation for mouse-click and keyboard-only users -- that there is a interactive toolbar or for what each tool is, what it does, how to access and what the different tool modes are, and how to use them once they are activated or engaged.
+
+It fails for screen readers as the toolbar icons are even explained as interactive buttons[^1] (missing low level semantics). This will be mentioned again in future tests related to semantics/conforming to standard use of HTML materials.
+
+[^1]: The plot tools show as "empty group" on MacOS VoiceOver.
 
 ## Expected Behavior (Pass/Fail)
 
