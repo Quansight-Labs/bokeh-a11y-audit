@@ -20,7 +20,7 @@ Line charts: Pass at 4.82.
 
 Table: Fails contrast for selection highlight at 1.07.
 
-Bar chart: Passes with black borders and white space between bars. 
+Bar chart: Passes with black borders and white space between bars.
 
 Color bar: All colors fail for ordered pairs. See both "Problems.." sections below.
 

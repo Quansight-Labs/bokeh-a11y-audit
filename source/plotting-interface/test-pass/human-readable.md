@@ -10,7 +10,7 @@ Data in text is not human-readable.
 
 ## Results Summary
 
-Plotting interface passes for human-readability. 
+Plotting interface passes for human-readability.
 
 Zooming in/out is bound to the data with a logical minimum, which keeps axes labels human-readable at all times.
 

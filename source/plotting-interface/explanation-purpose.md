@@ -49,7 +49,8 @@ Note that "No explanation for purpose or how to read" may appear identical at fi
 _Updated as of: December 30, 2026_
 
 ## Notes
-<!-- 
+
+<!--
 This could conditionally pass depending on how you view it. I'm not sure if the plotting interface is responsible for also providing explanations for each chart's purpose and how to read, use, and interpret it. Users do need this, and I'm not sure where in our testing this will apply so I want to reiterate it here. -->
 
 [Documentation for plot creators](https://github.com/bokeh/bokeh/pull/16142) mentions including relevant text descriptions for why and how to read the plots.

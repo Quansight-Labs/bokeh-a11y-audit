@@ -47,7 +47,7 @@ See "Plot tools: Controls are inapproriate" as well.
 - Windows 11 Build 22631.3958
 
 _Updated as of: December 30, 2026_
-<!-- 
+<!--
 ## Notes
 
 We noted these same issues in the plot tools testing, but I wanted to reiterate them here. -->
